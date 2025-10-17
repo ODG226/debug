@@ -1,0 +1,25 @@
+name: debug
+description: Une application Flutter pour afficher la liste des étudiants et leurs moyennes.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Tests d'intégration
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
